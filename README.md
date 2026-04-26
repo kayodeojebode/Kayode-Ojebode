@@ -39,4 +39,4 @@ To secure a Cloud Support or Junior Cloud Engineer role in the UK and continue b
 Derby, United Kingdom
 
 ## 📫 Let's Connect
-(Add your LinkedIn link here)
+www.linkedin.com/in/kayode-ojebode-522102210
